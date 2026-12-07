@@ -1,96 +1,69 @@
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+AI%2C+ML+%26+Deep+Learning;Python+%7C+Django+%7C+React+%7C+Java;Always+learning.+Always+building." alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/ryoaonetsuki/ryoaonetsuki/main/assets/kawaii-cat.gif" width="130" alt="Cute animated cat" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Developer coding animation" />
 </p>
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a software developer interested in building practical applications, intelligent systems, and AI-powered solutions.
+I'm a full-stack developer building real-life software: production web apps that businesses and patients use every day, end to end, from Django REST backends to Next.js and React frontends.
 
-- 💻 Working with full-stack application development.
-- 🐍 Strong interest in Python and backend engineering.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
-- 🧠 Interested in NLP, Computer Vision and Generative AI.
-- 🔌 Experience working with sensor-based data and AI-powered systems.
-- 🚀 Focused on writing better code and continuously improving my engineering skills.
+- Building booking platforms, CRMs and partner portals for the travel industry.
+- Building software and device firmware for a neuro-rehabilitation product.
+- Experimenting with AI agents and LLM pipelines on the side.
+- Care about clean code, good tooling and shipping in small, reviewable steps.
 
 ---
 
-## ⚡ Technical Skills
+## Tech Stack
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Programming languages" />
-</p>
-
-### Frameworks & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=django,react,postgres,mysql,git,github,vscode" alt="Frameworks and development tools" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,pytorch" alt="AI and machine learning tools" />
-</p>
-
-**Areas of experience and interest:**
-
-- Machine Learning and Deep Learning
-- Natural Language Processing
-- Computer Vision and MediaPipe
-- Generative AI and Prompt Engineering
-- REST API Development
-- Backend Development and Database Management
-
----
-
-## 💼 What I've Worked On
-
-### 🤖 AI & Generative AI
-
-- Contributed to developing beginner-friendly Generative AI learning resources.
-- Explored practical AI applications and prompt engineering.
-- Worked with machine learning models for sensor-based data analysis.
-
-### 🧠 Computer Vision & Rehabilitation Technology
-
-- Worked on AI-powered rehabilitation solutions.
-- Explored pose estimation and human movement tracking using MediaPipe.
-- Worked with sensor data and predictive modelling.
-
-### 🌐 Full-Stack Development
-
-- Developing and maintaining web applications.
-- Working with Django, React and PostgreSQL.
-- Building APIs, dashboards and application features.
-- Improving application performance and user experience.
-
----
-
-## 🧰 Tools I Work With
+<p align="center"><b>Languages</b></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,docker,postman,figma,github,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,html,css" alt="Languages" />
+</p>
+
+<p align="center"><b>Backend</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,redis,aws" alt="Backend" />
+</p>
+
+<p align="center"><b>Frontend</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Frontend" />
+</p>
+
+<p align="center"><b>AI and ML</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="AI and ML" />
+</p>
+
+<p align="center"><b>Tools and deployment</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,cloudflare,vercel,linux,postman,figma,vscode" alt="Tools and deployment" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## What I Work On
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raj-Shriwastav&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raj-Shriwastav&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+### Travel platform
+
+- Django REST API for a multi-brand travel company: packages, hotels, bookings, payments, leads and notifications.
+- Internal CRM dashboard in React, TypeScript and Django.
+- Customer website and a partner portal for travel agents in Next.js, React 19 and Tailwind.
+
+### AI projects
+
+- **Research Paper Summarizer:** a pipeline that harvests new arXiv papers, picks the relevant ones, parses the PDFs and emails a summarized digest, with fallback across several LLM providers.
+- **Personal Agent:** a productivity assistant on FastAPI, React and PostgreSQL that tracks goals, tasks and GitHub activity, with a human approving every important action.
+- Earlier work on pose estimation with MediaPipe and ML models on sensor data.
+
+---
+
+## GitHub Stats
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Raj-Shriwastav&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -98,7 +71,7 @@ I'm a software developer interested in building practical applications, intellig
 
 ---
 
-## 🐍 Contribution Activity
+## Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
@@ -106,14 +79,17 @@ I'm a software developer interested in building practical applications, intellig
 
 ---
 
-## 🤝 Let's Connect
+## Connect
 
 <p align="center">
   <a href="https://github.com/Raj-Shriwastav">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/raj-shriwastava/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/RAJ_SHRIWASTAV4">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
 </p>
 
@@ -121,8 +97,4 @@ I'm a software developer interested in building practical applications, intellig
   <img src="https://komarev.com/ghpvc/?username=Raj-Shriwastav&style=flat-square&color=blueviolet" alt="Profile views" />
 </p>
 
-<h3 align="center">💡 Learn • Build • Improve • Repeat</h3>
-
-<p align="center">
-  <i>Thanks for visiting my profile! Have a great day. ✨</i>
-</p>
+<h3 align="center">Learn. Build. Improve. Repeat.</h3>
